@@ -1,0 +1,2 @@
+# bjornthompson
+sql-analytics-portfolio
